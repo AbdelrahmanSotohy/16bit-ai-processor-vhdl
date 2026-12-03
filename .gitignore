@@ -1,0 +1,24 @@
+# Quartus build output
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.sof
+*.pof
+*.done
+*.jdi
+*.pin
+*.sld
+*.qarlog
+# ModelSim output
+transcript
+*.wlf
+*.cr.mti
+modelsim.ini
+**/work/*
+!**/work/_info

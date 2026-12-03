@@ -1,0 +1,22 @@
+# Quartus project settings. AI_EN, PROG_SEL and TEST_CASE are set as top-level generics below.
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE115F29C7
+set_global_assignment -name TOP_LEVEL_ENTITY cpu_pipeline
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 13.1
+set_global_assignment -name LAST_QUARTUS_VERSION 13.1
+set_global_assignment -name VHDL_INPUT_VERSION VHDL_1993
+set_global_assignment -name VHDL_FILE rtl/register_file.vhdl
+set_global_assignment -name VHDL_FILE rtl/alu.vhdl
+set_global_assignment -name VHDL_FILE rtl/ai_unit.vhdl
+set_global_assignment -name VHDL_FILE rtl/control_unit.vhdl
+set_global_assignment -name VHDL_FILE rtl/data_ram.vhdl
+set_global_assignment -name VHDL_FILE rtl/pipe_instruction_rom.vhdl
+set_global_assignment -name VHDL_FILE rtl/forwarding_unit.vhdl
+set_global_assignment -name VHDL_FILE rtl/hazard_unit.vhdl
+set_global_assignment -name VHDL_FILE rtl/cpu_pipeline.vhdl
+set_global_assignment -name SDC_FILE clock.sdc
+set_parameter -name AI_EN true
+set_parameter -name PROG_SEL 0
+set_parameter -name TEST_CASE 1
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_WEAK_PULLUP "AS INPUT TRI-STATED"
+set_global_assignment -name NUM_PARALLEL_PROCESSORS ALL
